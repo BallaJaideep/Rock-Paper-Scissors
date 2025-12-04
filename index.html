@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor Game</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-wrapper">
+        <div class="game-container">
+            <h1 class="game-title">Rock Paper Scissor</h1>
+
+            <p class="round-info">
+                Round <span id="roundNumber">0</span> / <span id="totalRounds">5</span>
+            </p>
+
+            <!-- Countdown in center -->
+            <div id="countdown" class="countdown"></div>
+
+            <!-- Players section -->
+            <div class="players">
+                <div class="player">
+                    <h2 class="player-name">Computer</h2>
+                    <div class="image-box">
+                        <img id="computer" src="computer.png" alt="Computer">
+                    </div>
+                    <p class="score">Points: <span id="computerScore">0</span></p>
+                </div>
+
+                <div class="player">
+                    <h2 class="player-name">You</h2>
+                    <div class="image-box">
+                        <img id="human" src="human.png" alt="You">
+                    </div>
+                    <p class="score">Points: <span id="humanScore">0</span></p>
+                </div>
+            </div>
+
+            <!-- Start / Reset buttons -->
+            <div class="controls">
+                <button id="startBtn" class="primary-btn">Start Game</button>
+                <button id="resetBtn" class="secondary-btn">Reset</button>
+            </div>
+
+            <!-- Choices -->
+            <div class="choices">
+                <button class="choice-btn" id="rock">Rock</button>
+                <button class="choice-btn" id="paper">Paper</button>
+                <button class="choice-btn" id="scissor">Scissor</button>
+            </div>
+
+            <!-- Result message -->
+            <p id="resultMessage" class="result-message">
+                Click "Start Game" to begin.
+            </p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
+

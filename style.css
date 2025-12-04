@@ -1,0 +1,198 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    min-height: 100vh;
+    font-family: "Press Start 2P", system-ui;
+    background: linear-gradient(145deg, #003322, #00886b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main wrapper */
+.game-wrapper {
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Game container */
+.game-container {
+    position: relative;
+    background: rgba(0, 0, 0, 0.78);
+    border: 2px solid #00e3a6;
+    border-radius: 18px;
+    padding: 30px 25px;
+    width: 97%;
+    max-width: 1100px;
+    text-align: center;
+}
+
+/* Title */
+.game-title {
+    font-size: clamp(22px, 4vw, 32px);
+    color: #ff4040;
+    margin-bottom: 18px;
+}
+
+/* Round info */
+.round-info {
+    color: #ffb3b3;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+/* Countdown in middle */
+.countdown {
+    position: absolute;
+    top: 48%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+    font-size: clamp(32px, 6vw, 50px);
+    color: #ff3333;
+    font-weight: bold;
+    pointer-events: none;
+}
+
+/* Players section */
+.players {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 18px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+}
+
+/* Each player column */
+.player {
+    flex: 1 1 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Player names */
+.player-name {
+    color: #ff2a2a;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Image container */
+.image-box {
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 4 / 3;
+    background: #000;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid #00e3a6;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Score under images */
+.score {
+    color: #ff2a2a;
+    font-size: 16px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Start / Reset buttons row */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+/* Main buttons */
+.primary-btn,
+.secondary-btn {
+    background: #d50000;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+    background: #b00000;
+}
+
+/* Choice buttons row */
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+/* ROCK / PAPER / SCISSOR buttons */
+.choice-btn {
+    background: #d50000;
+    color: #ffffff;
+    border: none;
+    padding: 10px 0;
+    width: 130px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.choice-btn:hover:enabled {
+    background: #b00000;
+    transform: scale(1.05);
+}
+
+.choice-btn:disabled {
+    background: #550000;
+    color: #ffffff;
+    opacity: 0.6;
+}
+
+/* Result text */
+.result-message {
+    color: #ffeeee;
+    font-size: 16px;
+    margin-top: 12px;
+    min-height: 25px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .players {
+        flex-direction: column;
+    }
+
+    .image-box {
+        max-width: 350px;
+    }
+
+    .choice-btn,
+    .primary-btn,
+    .secondary-btn {
+        width: 100%;
+        max-width: 260px;
+    }
+}
+
+
